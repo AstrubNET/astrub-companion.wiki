@@ -1,0 +1,1 @@
+Astrub Companion est un projet communautaire indépendant, non affilié à Ankama. — [Astrub.net](https://www.astrub.net/) · [Dépôt](https://github.com/AstrubNET/astrub-companion) · [Releases](https://github.com/AstrubNET/astrub-companion/releases/latest)
